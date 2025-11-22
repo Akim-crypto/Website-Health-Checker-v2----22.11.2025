@@ -1,0 +1,14 @@
+{
+  "id": 1,
+  "status": "done",
+  "links": [
+    {
+      "url": "google.com",
+      "status": "available"
+    },
+    {
+      "url": "malformedlink.gg",
+      "status": "not available"
+    }
+  ]
+}
